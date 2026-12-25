@@ -1,0 +1,694 @@
+perjalanan,berangkat,rute,jalur,unit,km_pp,biaya_juta,pengangkut
+T0069,2026-06-08,Cirebon,Pantura,6,355,4.27,Angkutan Citra
+T0070,2026-06-08,Tegal,Pantura,4,518,5.706,Trans Gemilang
+T0071,2026-06-08,Pekalongan,Pantura,4,662,6.976,Trans Gemilang
+T0072,2026-06-08,Jember,Timur,2,1817,17.144,Angkutan Citra
+T0073,2026-06-08,Jakarta Barat,Barat,6,160,2.556,Sarana Antar Unit
+T0074,2026-06-08,Tangerang,Barat,6,194,2.854,Trans Gemilang
+T0075,2026-06-08,Jakarta Timur,Barat,6,118,2.186,Trans Gemilang
+T0076,2026-06-09,Tasikmalaya,Priangan,6,370,4.404,Sarana Antar Unit
+T0077,2026-06-09,Kediri,Timur,6,1348,13.009,Angkutan Citra
+T0078,2026-06-09,Semarang,Pantura,6,868,8.787,Angkutan Citra
+T0079,2026-06-09,Malang,Timur,5,1522,14.547,Angkutan Citra
+T0080,2026-06-09,Surabaya,Timur,6,1509,14.428,Angkutan Citra
+T0081,2026-06-10,Purwokerto,Selatan,1,606,6.479,Sarana Antar Unit
+T0082,2026-06-10,Bandung,Priangan,6,181,2.743,Trans Gemilang
+T0083,2026-06-10,Garut,Priangan,6,292,3.723,Angkutan Citra
+T0084,2026-06-10,Magelang,Selatan,1,855,8.673,Sarana Antar Unit
+T0085,2026-06-11,Bogor,Barat,5,160,2.554,Trans Gemilang
+T0086,2026-06-11,Cimahi,Priangan,6,163,2.586,Trans Gemilang
+T0087,2026-06-11,Jakarta Barat,Barat,6,160,2.556,Sarana Antar Unit
+T0088,2026-06-12,Madiun,Timur,5,1204,11.747,Sarana Antar Unit
+T0089,2026-06-12,Tangerang,Barat,6,194,2.854,Trans Gemilang
+T0090,2026-06-12,Cirebon,Pantura,6,355,4.27,Trans Gemilang
+T0091,2026-06-12,Solo,Selatan,5,1019,10.116,Angkutan Citra
+T0092,2026-06-12,Jakarta Timur,Barat,6,118,2.186,Sarana Antar Unit
+T0093,2026-06-12,Bandung,Priangan,6,181,2.743,Angkutan Citra
+T0094,2026-06-12,Surabaya,Timur,6,1509,14.428,Angkutan Citra
+T0095,2026-06-13,Serang,Barat,2,326,4.018,Sarana Antar Unit
+T0096,2026-06-13,Tegal,Pantura,1,518,5.706,Angkutan Citra
+T0097,2026-06-13,Yogyakarta,Selatan,6,928,9.316,Trans Gemilang
+T0098,2026-06-13,Jakarta Barat,Barat,6,160,2.556,Angkutan Citra
+T0099,2026-06-13,Semarang,Pantura,6,868,8.787,Sarana Antar Unit
+T0100,2026-06-13,Tangerang,Barat,6,194,2.854,Trans Gemilang
+T0101,2026-06-13,Surabaya,Timur,6,1509,14.428,Sarana Antar Unit
+T0102,2026-06-15,Malang,Timur,6,1522,14.547,Sarana Antar Unit
+T0103,2026-06-15,Tasikmalaya,Priangan,2,370,4.404,Trans Gemilang
+T0104,2026-06-15,Pekalongan,Pantura,2,662,6.976,Trans Gemilang
+T0105,2026-06-16,Garut,Priangan,4,292,3.723,Sarana Antar Unit
+T0106,2026-06-16,Kediri,Timur,3,1348,13.009,Sarana Antar Unit
+T0107,2026-06-16,Cimahi,Priangan,3,163,2.586,Angkutan Citra
+T0108,2026-06-16,Jakarta Timur,Barat,6,118,2.186,Sarana Antar Unit
+T0109,2026-06-17,Bandung,Priangan,3,181,2.743,Angkutan Citra
+T0110,2026-06-17,Purwokerto,Selatan,4,606,6.479,Trans Gemilang
+T0111,2026-06-17,Surabaya,Timur,6,1509,14.428,Angkutan Citra
+T0112,2026-06-17,Tangerang,Barat,6,194,2.854,Angkutan Citra
+T0113,2026-06-18,Jakarta Barat,Barat,6,160,2.556,Sarana Antar Unit
+T0114,2026-06-18,Bogor,Barat,6,160,2.554,Sarana Antar Unit
+T0115,2026-06-18,Cirebon,Pantura,5,355,4.27,Angkutan Citra
+T0116,2026-06-18,Magelang,Selatan,4,855,8.673,Angkutan Citra
+T0117,2026-06-18,Jember,Timur,4,1817,17.144,Angkutan Citra
+T0118,2026-06-18,Jakarta Timur,Barat,6,118,2.186,Trans Gemilang
+T0119,2026-06-19,Tegal,Pantura,5,518,5.706,Trans Gemilang
+T0120,2026-06-19,Semarang,Pantura,5,868,8.787,Angkutan Citra
+T0121,2026-06-19,Yogyakarta,Selatan,4,928,9.316,Sarana Antar Unit
+T0122,2026-06-19,Solo,Selatan,6,1019,10.116,Trans Gemilang
+T0123,2026-06-19,Malang,Timur,6,1522,14.547,Trans Gemilang
+T0124,2026-06-19,Tangerang,Barat,6,194,2.854,Sarana Antar Unit
+T0125,2026-06-19,Surabaya,Timur,6,1509,14.428,Sarana Antar Unit
+T0126,2026-06-20,Pekalongan,Pantura,4,662,6.976,Trans Gemilang
+T0127,2026-06-20,Madiun,Timur,2,1204,11.747,Sarana Antar Unit
+T0128,2026-06-20,Jakarta Timur,Barat,6,118,2.186,Sarana Antar Unit
+T0129,2026-06-20,Jakarta Barat,Barat,6,160,2.556,Angkutan Citra
+T0130,2026-06-22,Bandung,Priangan,6,181,2.743,Sarana Antar Unit
+T0131,2026-06-22,Tasikmalaya,Priangan,4,370,4.404,Trans Gemilang
+T0132,2026-06-22,Jakarta Barat,Barat,6,160,2.556,Angkutan Citra
+T0133,2026-06-23,Serang,Barat,6,326,4.018,Sarana Antar Unit
+T0134,2026-06-23,Cimahi,Priangan,4,163,2.586,Angkutan Citra
+T0135,2026-06-23,Bogor,Barat,6,160,2.554,Sarana Antar Unit
+T0136,2026-06-23,Jakarta Timur,Barat,6,118,2.186,Angkutan Citra
+T0137,2026-06-24,Tangerang,Barat,6,194,2.854,Angkutan Citra
+T0138,2026-06-24,Purwokerto,Selatan,2,606,6.479,Angkutan Citra
+T0139,2026-06-24,Solo,Selatan,5,1019,10.116,Angkutan Citra
+T0140,2026-06-24,Surabaya,Timur,6,1509,14.428,Angkutan Citra
+T0141,2026-06-24,Semarang,Pantura,6,868,8.787,Angkutan Citra
+T0142,2026-06-24,Bandung,Priangan,6,181,2.743,Sarana Antar Unit
+T0143,2026-06-24,Jakarta Barat,Barat,6,160,2.556,Angkutan Citra
+T0144,2026-06-25,Tegal,Pantura,4,518,5.706,Angkutan Citra
+T0145,2026-06-25,Garut,Priangan,5,292,3.723,Angkutan Citra
+T0146,2026-06-25,Cirebon,Pantura,6,355,4.27,Angkutan Citra
+T0147,2026-06-25,Magelang,Selatan,1,855,8.673,Angkutan Citra
+T0148,2026-06-25,Yogyakarta,Selatan,6,928,9.316,Sarana Antar Unit
+T0149,2026-06-25,Malang,Timur,6,1522,14.547,Angkutan Citra
+T0150,2026-06-25,Jember,Timur,3,1817,17.144,Sarana Antar Unit
+T0151,2026-06-26,Jakarta Timur,Barat,6,118,2.186,Trans Gemilang
+T0152,2026-06-26,Bogor,Barat,6,160,2.554,Trans Gemilang
+T0153,2026-06-26,Pekalongan,Pantura,6,662,6.976,Angkutan Citra
+T0154,2026-06-26,Bandung,Priangan,6,181,2.743,Sarana Antar Unit
+T0155,2026-06-27,Surabaya,Timur,6,1509,14.428,Angkutan Citra
+T0156,2026-06-27,Jakarta Barat,Barat,6,160,2.556,Trans Gemilang
+T0157,2026-06-27,Tangerang,Barat,6,194,2.854,Angkutan Citra
+T0158,2026-06-29,Kediri,Timur,5,1348,13.009,Trans Gemilang
+T0159,2026-06-29,Tasikmalaya,Priangan,2,370,4.404,Angkutan Citra
+T0160,2026-06-29,Malang,Timur,6,1522,14.547,Trans Gemilang
+T0161,2026-06-29,Jakarta Timur,Barat,6,118,2.186,Angkutan Citra
+T0162,2026-06-30,Madiun,Timur,4,1204,11.747,Sarana Antar Unit
+T0163,2026-06-30,Serang,Barat,3,326,4.018,Sarana Antar Unit
+T0164,2026-06-30,Semarang,Pantura,6,868,8.787,Angkutan Citra
+T0165,2026-06-30,Yogyakarta,Selatan,5,928,9.316,Angkutan Citra
+T0166,2026-06-30,Bandung,Priangan,6,181,2.743,Angkutan Citra
+T0167,2026-06-30,Cirebon,Pantura,6,355,4.27,Angkutan Citra
+T0168,2026-06-30,Bogor,Barat,6,160,2.554,Angkutan Citra
+T0169,2026-07-01,Tegal,Pantura,4,518,5.706,Angkutan Citra
+T0170,2026-07-01,Pekalongan,Pantura,2,662,6.976,Angkutan Citra
+T0171,2026-07-01,Surabaya,Timur,6,1509,14.428,Sarana Antar Unit
+T0172,2026-07-01,Jakarta Timur,Barat,6,118,2.186,Angkutan Citra
+T0173,2026-07-01,Jakarta Barat,Barat,6,160,2.556,Sarana Antar Unit
+T0174,2026-07-02,Tangerang,Barat,6,194,2.854,Angkutan Citra
+T0175,2026-07-02,Purwokerto,Selatan,5,606,6.479,Sarana Antar Unit
+T0176,2026-07-02,Bogor,Barat,6,160,2.554,Sarana Antar Unit
+T0177,2026-07-03,Magelang,Selatan,5,855,8.673,Sarana Antar Unit
+T0178,2026-07-03,Solo,Selatan,6,1019,10.116,Sarana Antar Unit
+T0179,2026-07-03,Malang,Timur,6,1522,14.547,Angkutan Citra
+T0180,2026-07-03,Jakarta Timur,Barat,6,118,2.186,Sarana Antar Unit
+T0181,2026-07-03,Bandung,Priangan,6,181,2.743,Trans Gemilang
+T0182,2026-07-03,Bandung,Priangan,6,181,2.743,Trans Gemilang
+T0183,2026-07-03,Jakarta Barat,Barat,6,160,2.556,Trans Gemilang
+T0184,2026-07-03,Cirebon,Pantura,6,355,4.27,Angkutan Citra
+T0185,2026-07-04,Semarang,Pantura,6,868,8.787,Sarana Antar Unit
+T0186,2026-07-04,Yogyakarta,Selatan,6,928,9.316,Angkutan Citra
+T0187,2026-07-06,Madiun,Timur,2,1204,11.747,Angkutan Citra
+T0188,2026-07-06,Surabaya,Timur,6,1509,14.428,Angkutan Citra
+T0189,2026-07-06,Tasikmalaya,Priangan,3,370,4.404,Trans Gemilang
+T0190,2026-07-06,Jakarta Barat,Barat,6,160,2.556,Sarana Antar Unit
+T0191,2026-07-06,Jakarta Timur,Barat,6,118,2.186,Angkutan Citra
+T0192,2026-07-07,Cimahi,Priangan,5,163,2.586,Angkutan Citra
+T0193,2026-07-07,Kediri,Timur,1,1348,13.009,Angkutan Citra
+T0194,2026-07-07,Serang,Barat,4,326,4.018,Sarana Antar Unit
+T0195,2026-07-07,Tegal,Pantura,6,518,5.706,Angkutan Citra
+T0196,2026-07-07,Pekalongan,Pantura,4,662,6.976,Trans Gemilang
+T0197,2026-07-07,Bandung,Priangan,6,181,2.743,Angkutan Citra
+T0198,2026-07-07,Semarang,Pantura,6,868,8.787,Angkutan Citra
+T0199,2026-07-08,Malang,Timur,3,1522,14.547,Sarana Antar Unit
+T0200,2026-07-08,Jember,Timur,1,1817,17.144,Angkutan Citra
+T0201,2026-07-08,Tangerang,Barat,6,194,2.854,Trans Gemilang
+T0202,2026-07-08,Bogor,Barat,5,160,2.554,Angkutan Citra
+T0203,2026-07-08,Solo,Selatan,6,1019,10.116,Sarana Antar Unit
+T0204,2026-07-09,Garut,Priangan,4,292,3.723,Angkutan Citra
+T0205,2026-07-09,Cirebon,Pantura,6,355,4.27,Sarana Antar Unit
+T0206,2026-07-09,Purwokerto,Selatan,4,606,6.479,Sarana Antar Unit
+T0207,2026-07-09,Magelang,Selatan,3,855,8.673,Angkutan Citra
+T0208,2026-07-09,Jakarta Timur,Barat,6,118,2.186,Trans Gemilang
+T0209,2026-07-10,Bandung,Priangan,6,181,2.743,Trans Gemilang
+T0210,2026-07-10,Surabaya,Timur,6,1509,14.428,Angkutan Citra
+T0211,2026-07-10,Semarang,Pantura,6,868,8.787,Angkutan Citra
+T0212,2026-07-10,Yogyakarta,Selatan,6,928,9.316,Sarana Antar Unit
+T0213,2026-07-10,Jakarta Timur,Barat,6,118,2.186,Trans Gemilang
+T0214,2026-07-10,Jakarta Timur,Barat,6,118,2.186,Angkutan Citra
+T0215,2026-07-11,Madiun,Timur,5,1204,11.747,Sarana Antar Unit
+T0216,2026-07-11,Jakarta Barat,Barat,5,160,2.556,Angkutan Citra
+T0217,2026-07-11,Tasikmalaya,Priangan,2,370,4.404,Sarana Antar Unit
+T0218,2026-07-11,Tegal,Pantura,2,518,5.706,Angkutan Citra
+T0219,2026-07-11,Tangerang,Barat,6,194,2.854,Trans Gemilang
+T0220,2026-07-13,Kediri,Timur,3,1348,13.009,Sarana Antar Unit
+T0221,2026-07-13,Cimahi,Priangan,5,163,2.586,Angkutan Citra
+T0222,2026-07-13,Bogor,Barat,6,160,2.554,Sarana Antar Unit
+T0223,2026-07-13,Bandung,Priangan,6,181,2.743,Sarana Antar Unit
+T0224,2026-07-13,Solo,Selatan,6,1019,10.116,Angkutan Citra
+T0225,2026-07-14,Tangerang,Barat,6,194,2.854,Angkutan Citra
+T0226,2026-07-14,Serang,Barat,5,326,4.018,Trans Gemilang
+T0227,2026-07-14,Cirebon,Pantura,1,355,4.27,Trans Gemilang
+T0228,2026-07-14,Surabaya,Timur,6,1509,14.428,Angkutan Citra
+T0229,2026-07-14,Jakarta Timur,Barat,6,118,2.186,Trans Gemilang
+T0230,2026-07-14,Semarang,Pantura,6,868,8.787,Angkutan Citra
+T0231,2026-07-14,Bogor,Barat,6,160,2.554,Angkutan Citra
+T0232,2026-07-15,Pekalongan,Pantura,5,662,6.976,Sarana Antar Unit
+T0233,2026-07-15,Purwokerto,Selatan,4,606,6.479,Angkutan Citra
+T0234,2026-07-15,Yogyakarta,Selatan,3,928,9.316,Trans Gemilang
+T0235,2026-07-15,Malang,Timur,4,1522,14.547,Angkutan Citra
+T0236,2026-07-15,Bandung,Priangan,6,181,2.743,Angkutan Citra
+T0237,2026-07-15,Solo,Selatan,6,1019,10.116,Angkutan Citra
+T0238,2026-07-16,Garut,Priangan,3,292,3.723,Angkutan Citra
+T0239,2026-07-16,Surabaya,Timur,6,1509,14.428,Sarana Antar Unit
+T0240,2026-07-16,Jakarta Barat,Barat,6,160,2.556,Angkutan Citra
+T0241,2026-07-17,Madiun,Timur,6,1204,11.747,Angkutan Citra
+T0242,2026-07-17,Tangerang,Barat,6,194,2.854,Angkutan Citra
+T0243,2026-07-17,Tegal,Pantura,2,518,5.706,Angkutan Citra
+T0244,2026-07-17,Jember,Timur,5,1817,17.144,Trans Gemilang
+T0245,2026-07-17,Jakarta Timur,Barat,6,118,2.186,Sarana Antar Unit
+T0246,2026-07-17,Cimahi,Priangan,6,163,2.586,Angkutan Citra
+T0247,2026-07-18,Kediri,Timur,5,1348,13.009,Sarana Antar Unit
+T0248,2026-07-18,Bandung,Priangan,6,181,2.743,Angkutan Citra
+T0249,2026-07-18,Semarang,Pantura,6,868,8.787,Angkutan Citra
+T0250,2026-07-18,Surabaya,Timur,6,1509,14.428,Sarana Antar Unit
+T0251,2026-07-18,Jakarta Timur,Barat,6,118,2.186,Angkutan Citra
+T0252,2026-07-20,Jakarta Barat,Barat,6,160,2.556,Angkutan Citra
+T0253,2026-07-20,Serang,Barat,5,326,4.018,Sarana Antar Unit
+T0254,2026-07-20,Bogor,Barat,6,160,2.554,Trans Gemilang
+T0255,2026-07-20,Cirebon,Pantura,6,355,4.27,Sarana Antar Unit
+T0256,2026-07-20,Solo,Selatan,4,1019,10.116,Trans Gemilang
+T0257,2026-07-21,Purwokerto,Selatan,3,606,6.479,Angkutan Citra
+T0258,2026-07-21,Tasikmalaya,Priangan,3,370,4.404,Angkutan Citra
+T0259,2026-07-21,Pekalongan,Pantura,6,662,6.976,Trans Gemilang
+T0260,2026-07-21,Magelang,Selatan,3,855,8.673,Trans Gemilang
+T0261,2026-07-21,Yogyakarta,Selatan,2,928,9.316,Sarana Antar Unit
+T0262,2026-07-21,Malang,Timur,6,1522,14.547,Sarana Antar Unit
+T0263,2026-07-21,Tangerang,Barat,6,194,2.854,Trans Gemilang
+T0264,2026-07-22,Cimahi,Priangan,6,163,2.586,Angkutan Citra
+T0265,2026-07-23,Madiun,Timur,3,1204,11.747,Sarana Antar Unit
+T0266,2026-07-23,Jember,Timur,3,1817,17.144,Sarana Antar Unit
+T0267,2026-07-23,Jakarta Timur,Barat,6,118,2.186,Trans Gemilang
+T0268,2026-07-23,Jakarta Barat,Barat,6,160,2.556,Angkutan Citra
+T0269,2026-07-23,Bandung,Priangan,6,181,2.743,Sarana Antar Unit
+T0270,2026-07-23,Surabaya,Timur,6,1509,14.428,Sarana Antar Unit
+T0271,2026-07-24,Semarang,Pantura,6,868,8.787,Trans Gemilang
+T0272,2026-07-24,Bogor,Barat,5,160,2.554,Angkutan Citra
+T0273,2026-07-25,Serang,Barat,3,326,4.018,Sarana Antar Unit
+T0274,2026-07-25,Solo,Selatan,1,1019,10.116,Trans Gemilang
+T0275,2026-07-25,Kediri,Timur,4,1348,13.009,Angkutan Citra
+T0276,2026-07-25,Malang,Timur,6,1522,14.547,Trans Gemilang
+T0277,2026-07-27,Tangerang,Barat,6,194,2.854,Sarana Antar Unit
+T0278,2026-07-27,Tasikmalaya,Priangan,5,370,4.404,Sarana Antar Unit
+T0279,2026-07-27,Magelang,Selatan,6,855,8.673,Angkutan Citra
+T0280,2026-07-27,Bandung,Priangan,6,181,2.743,Trans Gemilang
+T0281,2026-07-27,Cimahi,Priangan,6,163,2.586,Sarana Antar Unit
+T0282,2026-07-27,Surabaya,Timur,6,1509,14.428,Sarana Antar Unit
+T0283,2026-07-28,Yogyakarta,Selatan,4,928,9.316,Angkutan Citra
+T0284,2026-07-28,Jakarta Barat,Barat,5,160,2.556,Trans Gemilang
+T0285,2026-07-28,Tegal,Pantura,5,518,5.706,Sarana Antar Unit
+T0286,2026-07-28,Purwokerto,Selatan,2,606,6.479,Angkutan Citra
+T0287,2026-07-28,Jakarta Timur,Barat,6,118,2.186,Angkutan Citra
+T0288,2026-07-29,Garut,Priangan,1,292,3.723,Angkutan Citra
+T0289,2026-07-29,Pekalongan,Pantura,5,662,6.976,Angkutan Citra
+T0290,2026-07-29,Semarang,Pantura,4,868,8.787,Trans Gemilang
+T0291,2026-07-29,Madiun,Timur,3,1204,11.747,Angkutan Citra
+T0292,2026-07-30,Jember,Timur,2,1817,17.144,Trans Gemilang
+T0293,2026-07-30,Bogor,Barat,6,160,2.554,Sarana Antar Unit
+T0294,2026-07-30,Bogor,Barat,6,160,2.554,Angkutan Citra
+T0295,2026-07-30,Cirebon,Pantura,4,355,4.27,Trans Gemilang
+T0296,2026-07-30,Solo,Selatan,6,1019,10.116,Angkutan Citra
+T0297,2026-07-30,Jakarta Timur,Barat,6,118,2.186,Angkutan Citra
+T0298,2026-07-31,Bandung,Priangan,6,181,2.743,Trans Gemilang
+T0299,2026-07-31,Malang,Timur,1,1522,14.547,Trans Gemilang
+T0300,2026-07-31,Surabaya,Timur,2,1509,14.428,Angkutan Citra
+T0301,2026-07-31,Cimahi,Priangan,6,163,2.586,Sarana Antar Unit
+T0302,2026-07-31,Jakarta Barat,Barat,6,160,2.556,Trans Gemilang
+T0303,2026-08-01,Tangerang,Barat,6,194,2.854,Trans Gemilang
+T0304,2026-08-01,Tasikmalaya,Priangan,5,370,4.404,Angkutan Citra
+T0305,2026-08-01,Jakarta Timur,Barat,6,118,2.186,Sarana Antar Unit
+T0306,2026-08-01,Jakarta Barat,Barat,6,160,2.556,Angkutan Citra
+T0307,2026-08-01,Cirebon,Pantura,6,355,4.27,Trans Gemilang
+T0308,2026-08-01,Surabaya,Timur,6,1509,14.428,Sarana Antar Unit
+T0309,2026-08-03,Serang,Barat,5,326,4.018,Sarana Antar Unit
+T0310,2026-08-03,Bogor,Barat,6,160,2.554,Trans Gemilang
+T0311,2026-08-03,Tegal,Pantura,4,518,5.706,Angkutan Citra
+T0312,2026-08-03,Yogyakarta,Selatan,5,928,9.316,Trans Gemilang
+T0313,2026-08-03,Madiun,Timur,6,1204,11.747,Angkutan Citra
+T0314,2026-08-03,Malang,Timur,6,1522,14.547,Angkutan Citra
+T0315,2026-08-04,Garut,Priangan,3,292,3.723,Sarana Antar Unit
+T0316,2026-08-04,Pekalongan,Pantura,3,662,6.976,Sarana Antar Unit
+T0317,2026-08-04,Semarang,Pantura,4,868,8.787,Trans Gemilang
+T0318,2026-08-04,Kediri,Timur,3,1348,13.009,Angkutan Citra
+T0319,2026-08-05,Cimahi,Priangan,5,163,2.586,Sarana Antar Unit
+T0320,2026-08-05,Purwokerto,Selatan,2,606,6.479,Angkutan Citra
+T0321,2026-08-06,Solo,Selatan,6,1019,10.116,Angkutan Citra
+T0322,2026-08-06,Jakarta Barat,Barat,6,160,2.556,Sarana Antar Unit
+T0323,2026-08-06,Tangerang,Barat,6,194,2.854,Angkutan Citra
+T0324,2026-08-06,Bandung,Priangan,6,181,2.743,Angkutan Citra
+T0325,2026-08-06,Surabaya,Timur,6,1509,14.428,Angkutan Citra
+T0326,2026-08-06,Bogor,Barat,6,160,2.554,Trans Gemilang
+T0327,2026-08-07,Jakarta Timur,Barat,6,118,2.186,Trans Gemilang
+T0328,2026-08-07,Tasikmalaya,Priangan,4,370,4.404,Angkutan Citra
+T0329,2026-08-07,Jember,Timur,5,1817,17.144,Trans Gemilang
+T0330,2026-08-07,Magelang,Selatan,4,855,8.673,Sarana Antar Unit
+T0331,2026-08-07,Serang,Barat,6,326,4.018,Trans Gemilang
+T0332,2026-08-07,Semarang,Pantura,6,868,8.787,Sarana Antar Unit
+T0333,2026-08-08,Cirebon,Pantura,4,355,4.27,Angkutan Citra
+T0334,2026-08-08,Malang,Timur,4,1522,14.547,Sarana Antar Unit
+T0335,2026-08-08,Bogor,Barat,6,160,2.554,Angkutan Citra
+T0336,2026-08-08,Jakarta Barat,Barat,6,160,2.556,Angkutan Citra
+T0337,2026-08-10,Surabaya,Timur,6,1509,14.428,Sarana Antar Unit
+T0338,2026-08-10,Tegal,Pantura,2,518,5.706,Sarana Antar Unit
+T0339,2026-08-10,Yogyakarta,Selatan,6,928,9.316,Angkutan Citra
+T0340,2026-08-11,Kediri,Timur,6,1348,13.009,Trans Gemilang
+T0341,2026-08-11,Solo,Selatan,5,1019,10.116,Trans Gemilang
+T0342,2026-08-11,Madiun,Timur,2,1204,11.747,Trans Gemilang
+T0343,2026-08-11,Jakarta Timur,Barat,6,118,2.186,Angkutan Citra
+T0344,2026-08-11,Jakarta Barat,Barat,6,160,2.556,Sarana Antar Unit
+T0345,2026-08-11,Tangerang,Barat,6,194,2.854,Sarana Antar Unit
+T0346,2026-08-11,Bandung,Priangan,6,181,2.743,Angkutan Citra
+T0347,2026-08-12,Cimahi,Priangan,3,163,2.586,Sarana Antar Unit
+T0348,2026-08-12,Garut,Priangan,5,292,3.723,Angkutan Citra
+T0349,2026-08-12,Semarang,Pantura,6,868,8.787,Angkutan Citra
+T0350,2026-08-12,Jakarta Timur,Barat,6,118,2.186,Angkutan Citra
+T0351,2026-08-13,Malang,Timur,6,1522,14.547,Angkutan Citra
+T0352,2026-08-13,Serang,Barat,4,326,4.018,Sarana Antar Unit
+T0353,2026-08-13,Bogor,Barat,6,160,2.554,Trans Gemilang
+T0354,2026-08-13,Pekalongan,Pantura,6,662,6.976,Angkutan Citra
+T0355,2026-08-13,Bandung,Priangan,6,181,2.743,Angkutan Citra
+T0356,2026-08-14,Tasikmalaya,Priangan,5,370,4.404,Angkutan Citra
+T0357,2026-08-14,Surabaya,Timur,6,1509,14.428,Angkutan Citra
+T0358,2026-08-14,Yogyakarta,Selatan,6,928,9.316,Sarana Antar Unit
+T0359,2026-08-14,Tangerang,Barat,6,194,2.854,Trans Gemilang
+T0360,2026-08-14,Semarang,Pantura,6,868,8.787,Angkutan Citra
+T0361,2026-08-15,Cirebon,Pantura,6,355,4.27,Angkutan Citra
+T0362,2026-08-15,Purwokerto,Selatan,4,606,6.479,Angkutan Citra
+T0363,2026-08-15,Bogor,Barat,6,160,2.554,Angkutan Citra
+T0364,2026-08-17,Solo,Selatan,5,1019,10.116,Sarana Antar Unit
+T0365,2026-08-17,Bandung,Priangan,6,181,2.743,Trans Gemilang
+T0366,2026-08-17,Surabaya,Timur,6,1509,14.428,Sarana Antar Unit
+T0367,2026-08-18,Jakarta Timur,Barat,6,118,2.186,Angkutan Citra
+T0368,2026-08-18,Jakarta Barat,Barat,6,160,2.556,Angkutan Citra
+T0369,2026-08-18,Cimahi,Priangan,2,163,2.586,Trans Gemilang
+T0370,2026-08-18,Garut,Priangan,3,292,3.723,Angkutan Citra
+T0371,2026-08-18,Madiun,Timur,4,1204,11.747,Sarana Antar Unit
+T0372,2026-08-18,Jember,Timur,3,1817,17.144,Sarana Antar Unit
+T0373,2026-08-19,Tangerang,Barat,6,194,2.854,Trans Gemilang
+T0374,2026-08-19,Tegal,Pantura,2,518,5.706,Angkutan Citra
+T0375,2026-08-19,Yogyakarta,Selatan,5,928,9.316,Angkutan Citra
+T0376,2026-08-19,Malang,Timur,4,1522,14.547,Sarana Antar Unit
+T0377,2026-08-19,Surabaya,Timur,6,1509,14.428,Sarana Antar Unit
+T0378,2026-08-19,Jakarta Barat,Barat,6,160,2.556,Angkutan Citra
+T0379,2026-08-20,Magelang,Selatan,4,855,8.673,Trans Gemilang
+T0380,2026-08-20,Bandung,Priangan,6,181,2.743,Sarana Antar Unit
+T0381,2026-08-20,Tangerang,Barat,6,194,2.854,Angkutan Citra
+T0382,2026-08-21,Purwokerto,Selatan,1,606,6.479,Angkutan Citra
+T0383,2026-08-21,Serang,Barat,5,326,4.018,Sarana Antar Unit
+T0384,2026-08-21,Bogor,Barat,5,160,2.554,Sarana Antar Unit
+T0385,2026-08-21,Tasikmalaya,Priangan,4,370,4.404,Sarana Antar Unit
+T0386,2026-08-21,Kediri,Timur,4,1348,13.009,Trans Gemilang
+T0387,2026-08-21,Semarang,Pantura,6,868,8.787,Sarana Antar Unit
+T0388,2026-08-22,Pekalongan,Pantura,2,662,6.976,Angkutan Citra
+T0389,2026-08-22,Jakarta Barat,Barat,6,160,2.556,Trans Gemilang
+T0390,2026-08-22,Surabaya,Timur,6,1509,14.428,Trans Gemilang
+T0391,2026-08-24,Cimahi,Priangan,5,163,2.586,Trans Gemilang
+T0392,2026-08-24,Jakarta Timur,Barat,6,118,2.186,Angkutan Citra
+T0393,2026-08-24,Garut,Priangan,6,292,3.723,Trans Gemilang
+T0394,2026-08-24,Cirebon,Pantura,6,355,4.27,Sarana Antar Unit
+T0395,2026-08-24,Madiun,Timur,2,1204,11.747,Angkutan Citra
+T0396,2026-08-24,Bogor,Barat,6,160,2.554,Sarana Antar Unit
+T0397,2026-08-25,Solo,Selatan,5,1019,10.116,Angkutan Citra
+T0398,2026-08-25,Tasikmalaya,Priangan,6,370,4.404,Angkutan Citra
+T0399,2026-08-25,Malang,Timur,3,1522,14.547,Angkutan Citra
+T0400,2026-08-25,Jember,Timur,2,1817,17.144,Sarana Antar Unit
+T0401,2026-08-25,Semarang,Pantura,6,868,8.787,Trans Gemilang
+T0402,2026-08-25,Serang,Barat,6,326,4.018,Angkutan Citra
+T0403,2026-08-26,Bandung,Priangan,5,181,2.743,Sarana Antar Unit
+T0404,2026-08-26,Magelang,Selatan,5,855,8.673,Angkutan Citra
+T0405,2026-08-26,Tangerang,Barat,6,194,2.854,Angkutan Citra
+T0406,2026-08-26,Surabaya,Timur,6,1509,14.428,Trans Gemilang
+T0407,2026-08-27,Yogyakarta,Selatan,6,928,9.316,Sarana Antar Unit
+T0408,2026-08-27,Kediri,Timur,6,1348,13.009,Sarana Antar Unit
+T0409,2026-08-27,Jakarta Timur,Barat,6,118,2.186,Angkutan Citra
+T0410,2026-08-27,Jakarta Barat,Barat,6,160,2.556,Sarana Antar Unit
+T0411,2026-08-28,Tegal,Pantura,5,518,5.706,Sarana Antar Unit
+T0412,2026-08-28,Pekalongan,Pantura,5,662,6.976,Trans Gemilang
+T0413,2026-08-28,Purwokerto,Selatan,6,606,6.479,Sarana Antar Unit
+T0414,2026-08-28,Semarang,Pantura,6,868,8.787,Sarana Antar Unit
+T0415,2026-08-28,Jakarta Barat,Barat,6,160,2.556,Trans Gemilang
+T0416,2026-08-28,Bandung,Priangan,6,181,2.743,Sarana Antar Unit
+T0417,2026-08-29,Cirebon,Pantura,5,355,4.27,Angkutan Citra
+T0418,2026-08-29,Madiun,Timur,2,1204,11.747,Trans Gemilang
+T0419,2026-08-29,Bogor,Barat,6,160,2.554,Angkutan Citra
+T0420,2026-08-29,Solo,Selatan,6,1019,10.116,Sarana Antar Unit
+T0421,2026-08-31,Malang,Timur,5,1522,14.547,Angkutan Citra
+T0422,2026-08-31,Jakarta Timur,Barat,6,118,2.186,Sarana Antar Unit
+T0423,2026-08-31,Tangerang,Barat,6,194,2.854,Sarana Antar Unit
+T0424,2026-08-31,Garut,Priangan,6,292,3.723,Angkutan Citra
+T0425,2026-08-31,Semarang,Pantura,6,868,8.787,Trans Gemilang
+T0426,2026-09-01,Serang,Barat,5,326,4.018,Trans Gemilang
+T0427,2026-09-01,Cimahi,Priangan,5,163,2.586,Angkutan Citra
+T0428,2026-09-01,Tasikmalaya,Priangan,3,370,4.404,Angkutan Citra
+T0429,2026-09-01,Magelang,Selatan,5,855,8.673,Trans Gemilang
+T0430,2026-09-01,Surabaya,Timur,6,1509,14.428,Sarana Antar Unit
+T0431,2026-09-02,Bandung,Priangan,6,181,2.743,Angkutan Citra
+T0432,2026-09-02,Solo,Selatan,6,1019,10.116,Trans Gemilang
+T0433,2026-09-02,Jakarta Timur,Barat,6,118,2.186,Angkutan Citra
+T0434,2026-09-02,Jakarta Barat,Barat,6,160,2.556,Angkutan Citra
+T0435,2026-09-02,Semarang,Pantura,6,868,8.787,Angkutan Citra
+T0436,2026-09-02,Tangerang,Barat,6,194,2.854,Sarana Antar Unit
+T0437,2026-09-03,Yogyakarta,Selatan,3,928,9.316,Angkutan Citra
+T0438,2026-09-03,Kediri,Timur,4,1348,13.009,Trans Gemilang
+T0439,2026-09-03,Surabaya,Timur,6,1509,14.428,Sarana Antar Unit
+T0440,2026-09-03,Bandung,Priangan,6,181,2.743,Angkutan Citra
+T0441,2026-09-03,Jakarta Timur,Barat,6,118,2.186,Angkutan Citra
+T0442,2026-09-04,Jember,Timur,2,1817,17.144,Angkutan Citra
+T0443,2026-09-04,Bogor,Barat,6,160,2.554,Trans Gemilang
+T0444,2026-09-04,Garut,Priangan,6,292,3.723,Sarana Antar Unit
+T0445,2026-09-04,Jakarta Barat,Barat,6,160,2.556,Sarana Antar Unit
+T0446,2026-09-04,Jakarta Timur,Barat,6,118,2.186,Angkutan Citra
+T0447,2026-09-05,Cirebon,Pantura,5,355,4.27,Trans Gemilang
+T0448,2026-09-05,Purwokerto,Selatan,2,606,6.479,Trans Gemilang
+T0449,2026-09-05,Madiun,Timur,4,1204,11.747,Sarana Antar Unit
+T0450,2026-09-05,Malang,Timur,6,1522,14.547,Angkutan Citra
+T0451,2026-09-07,Tasikmalaya,Priangan,6,370,4.404,Sarana Antar Unit
+T0452,2026-09-07,Semarang,Pantura,6,868,8.787,Sarana Antar Unit
+T0453,2026-09-07,Solo,Selatan,3,1019,10.116,Sarana Antar Unit
+T0454,2026-09-07,Tangerang,Barat,6,194,2.854,Angkutan Citra
+T0455,2026-09-07,Serang,Barat,5,326,4.018,Angkutan Citra
+T0456,2026-09-08,Magelang,Selatan,5,855,8.673,Trans Gemilang
+T0457,2026-09-08,Surabaya,Timur,6,1509,14.428,Trans Gemilang
+T0458,2026-09-08,Bogor,Barat,6,160,2.554,Trans Gemilang
+T0459,2026-09-08,Yogyakarta,Selatan,6,928,9.316,Trans Gemilang
+T0460,2026-09-08,Bandung,Priangan,6,181,2.743,Sarana Antar Unit
+T0461,2026-09-08,Jakarta Timur,Barat,6,118,2.186,Angkutan Citra
+T0462,2026-09-09,Pekalongan,Pantura,2,662,6.976,Sarana Antar Unit
+T0463,2026-09-09,Jakarta Barat,Barat,6,160,2.556,Sarana Antar Unit
+T0464,2026-09-09,Surabaya,Timur,6,1509,14.428,Sarana Antar Unit
+T0465,2026-09-09,Bandung,Priangan,6,181,2.743,Angkutan Citra
+T0466,2026-09-10,Tegal,Pantura,4,518,5.706,Sarana Antar Unit
+T0467,2026-09-10,Kediri,Timur,4,1348,13.009,Trans Gemilang
+T0468,2026-09-10,Malang,Timur,6,1522,14.547,Angkutan Citra
+T0469,2026-09-10,Cimahi,Priangan,4,163,2.586,Sarana Antar Unit
+T0470,2026-09-10,Garut,Priangan,2,292,3.723,Angkutan Citra
+T0471,2026-09-10,Solo,Selatan,6,1019,10.116,Angkutan Citra
+T0472,2026-09-10,Jakarta Timur,Barat,6,118,2.186,Trans Gemilang
+T0473,2026-09-11,Purwokerto,Selatan,5,606,6.479,Angkutan Citra
+T0474,2026-09-11,Jember,Timur,4,1817,17.144,Angkutan Citra
+T0475,2026-09-11,Tangerang,Barat,6,194,2.854,Trans Gemilang
+T0476,2026-09-11,Bogor,Barat,6,160,2.554,Sarana Antar Unit
+T0477,2026-09-11,Cirebon,Pantura,4,355,4.27,Angkutan Citra
+T0478,2026-09-11,Semarang,Pantura,5,868,8.787,Trans Gemilang
+T0479,2026-09-12,Serang,Barat,6,326,4.018,Sarana Antar Unit
+T0480,2026-09-12,Jakarta Barat,Barat,6,160,2.556,Angkutan Citra
+T0481,2026-09-12,Tasikmalaya,Priangan,6,370,4.404,Sarana Antar Unit
+T0482,2026-09-12,Surabaya,Timur,6,1509,14.428,Sarana Antar Unit
+T0483,2026-09-14,Magelang,Selatan,3,855,8.673,Sarana Antar Unit
+T0484,2026-09-14,Yogyakarta,Selatan,5,928,9.316,Sarana Antar Unit
+T0485,2026-09-14,Bandung,Priangan,6,181,2.743,Sarana Antar Unit
+T0486,2026-09-14,Malang,Timur,6,1522,14.547,Angkutan Citra
+T0487,2026-09-14,Surabaya,Timur,6,1509,14.428,Sarana Antar Unit
+T0488,2026-09-15,Madiun,Timur,4,1204,11.747,Angkutan Citra
+T0489,2026-09-15,Bogor,Barat,6,160,2.554,Trans Gemilang
+T0490,2026-09-15,Jakarta Timur,Barat,6,118,2.186,Trans Gemilang
+T0491,2026-09-15,Jakarta Barat,Barat,6,160,2.556,Trans Gemilang
+T0492,2026-09-15,Tangerang,Barat,6,194,2.854,Sarana Antar Unit
+T0493,2026-09-16,Cimahi,Priangan,3,163,2.586,Angkutan Citra
+T0494,2026-09-16,Pekalongan,Pantura,2,662,6.976,Angkutan Citra
+T0495,2026-09-16,Kediri,Timur,3,1348,13.009,Trans Gemilang
+T0496,2026-09-16,Cirebon,Pantura,6,355,4.27,Trans Gemilang
+T0497,2026-09-16,Semarang,Pantura,6,868,8.787,Trans Gemilang
+T0498,2026-09-17,Tasikmalaya,Priangan,3,370,4.404,Trans Gemilang
+T0499,2026-09-17,Purwokerto,Selatan,3,606,6.479,Sarana Antar Unit
+T0500,2026-09-17,Jember,Timur,2,1817,17.144,Angkutan Citra
+T0501,2026-09-17,Surabaya,Timur,6,1509,14.428,Angkutan Citra
+T0502,2026-09-17,Surabaya,Timur,6,1509,14.428,Sarana Antar Unit
+T0503,2026-09-17,Jakarta Timur,Barat,6,118,2.186,Trans Gemilang
+T0504,2026-09-18,Garut,Priangan,4,292,3.723,Sarana Antar Unit
+T0505,2026-09-18,Tegal,Pantura,4,518,5.706,Trans Gemilang
+T0506,2026-09-18,Malang,Timur,4,1522,14.547,Sarana Antar Unit
+T0507,2026-09-19,Tangerang,Barat,6,194,2.854,Angkutan Citra
+T0508,2026-09-19,Bandung,Priangan,6,181,2.743,Sarana Antar Unit
+T0509,2026-09-19,Bandung,Priangan,6,181,2.743,Angkutan Citra
+T0510,2026-09-19,Cirebon,Pantura,2,355,4.27,Angkutan Citra
+T0511,2026-09-21,Jakarta Barat,Barat,6,160,2.556,Sarana Antar Unit
+T0512,2026-09-21,Jakarta Barat,Barat,6,160,2.556,Sarana Antar Unit
+T0513,2026-09-21,Jakarta Barat,Barat,6,160,2.556,Sarana Antar Unit
+T0514,2026-09-21,Serang,Barat,6,326,4.018,Angkutan Citra
+T0515,2026-09-21,Bogor,Barat,6,160,2.554,Angkutan Citra
+T0516,2026-09-21,Semarang,Pantura,6,868,8.787,Sarana Antar Unit
+T0517,2026-09-21,Solo,Selatan,6,1019,10.116,Sarana Antar Unit
+T0518,2026-09-21,Jakarta Timur,Barat,6,118,2.186,Angkutan Citra
+T0519,2026-09-22,Magelang,Selatan,5,855,8.673,Angkutan Citra
+T0520,2026-09-22,Yogyakarta,Selatan,6,928,9.316,Sarana Antar Unit
+T0521,2026-09-22,Kediri,Timur,2,1348,13.009,Angkutan Citra
+T0522,2026-09-22,Surabaya,Timur,6,1509,14.428,Angkutan Citra
+T0523,2026-09-22,Cimahi,Priangan,4,163,2.586,Angkutan Citra
+T0524,2026-09-22,Bandung,Priangan,6,181,2.743,Angkutan Citra
+T0525,2026-09-23,Pekalongan,Pantura,6,662,6.976,Angkutan Citra
+T0526,2026-09-23,Madiun,Timur,3,1204,11.747,Sarana Antar Unit
+T0527,2026-09-23,Jakarta Timur,Barat,6,118,2.186,Angkutan Citra
+T0528,2026-09-23,Semarang,Pantura,6,868,8.787,Sarana Antar Unit
+T0529,2026-09-23,Purwokerto,Selatan,2,606,6.479,Angkutan Citra
+T0530,2026-09-24,Malang,Timur,4,1522,14.547,Angkutan Citra
+T0531,2026-09-24,Surabaya,Timur,6,1509,14.428,Angkutan Citra
+T0532,2026-09-24,Tangerang,Barat,6,194,2.854,Trans Gemilang
+T0533,2026-09-24,Bogor,Barat,6,160,2.554,Sarana Antar Unit
+T0534,2026-09-25,Tegal,Pantura,3,518,5.706,Sarana Antar Unit
+T0535,2026-09-25,Solo,Selatan,4,1019,10.116,Angkutan Citra
+T0536,2026-09-25,Bandung,Priangan,6,181,2.743,Angkutan Citra
+T0537,2026-09-26,Tasikmalaya,Priangan,4,370,4.404,Sarana Antar Unit
+T0538,2026-09-26,Cirebon,Pantura,6,355,4.27,Angkutan Citra
+T0539,2026-09-26,Jakarta Barat,Barat,6,160,2.556,Sarana Antar Unit
+T0540,2026-09-26,Jakarta Barat,Barat,6,160,2.556,Angkutan Citra
+T0541,2026-09-26,Tangerang,Barat,6,194,2.854,Angkutan Citra
+T0542,2026-09-28,Bogor,Barat,6,160,2.554,Angkutan Citra
+T0543,2026-09-28,Semarang,Pantura,6,868,8.787,Angkutan Citra
+T0544,2026-09-28,Semarang,Pantura,6,868,8.787,Trans Gemilang
+T0545,2026-09-28,Magelang,Selatan,4,855,8.673,Sarana Antar Unit
+T0546,2026-09-28,Yogyakarta,Selatan,4,928,9.316,Angkutan Citra
+T0547,2026-09-28,Surabaya,Timur,6,1509,14.428,Angkutan Citra
+T0548,2026-09-29,Jember,Timur,3,1817,17.144,Sarana Antar Unit
+T0549,2026-09-29,Jakarta Timur,Barat,6,118,2.186,Angkutan Citra
+T0550,2026-09-29,Serang,Barat,6,326,4.018,Trans Gemilang
+T0551,2026-09-29,Bandung,Priangan,6,181,2.743,Angkutan Citra
+T0552,2026-09-29,Bandung,Priangan,6,181,2.743,Trans Gemilang
+T0553,2026-09-29,Cimahi,Priangan,6,163,2.586,Trans Gemilang
+T0554,2026-09-29,Pekalongan,Pantura,1,662,6.976,Angkutan Citra
+T0555,2026-09-30,Purwokerto,Selatan,6,606,6.479,Angkutan Citra
+T0556,2026-09-30,Madiun,Timur,1,1204,11.747,Angkutan Citra
+T0557,2026-09-30,Kediri,Timur,6,1348,13.009,Angkutan Citra
+T0558,2026-09-30,Malang,Timur,6,1522,14.547,Trans Gemilang
+T0559,2026-10-01,Jakarta Timur,Barat,6,118,2.186,Trans Gemilang
+T0560,2026-10-01,Tangerang,Barat,6,194,2.854,Sarana Antar Unit
+T0561,2026-10-01,Serang,Barat,4,326,4.018,Angkutan Citra
+T0562,2026-10-01,Garut,Priangan,6,292,3.723,Sarana Antar Unit
+T0563,2026-10-02,Cirebon,Pantura,6,355,4.27,Sarana Antar Unit
+T0564,2026-10-02,Solo,Selatan,6,1019,10.116,Angkutan Citra
+T0565,2026-10-02,Solo,Selatan,6,1019,10.116,Sarana Antar Unit
+T0566,2026-10-02,Surabaya,Timur,6,1509,14.428,Trans Gemilang
+T0567,2026-10-02,Surabaya,Timur,6,1509,14.428,Angkutan Citra
+T0568,2026-10-02,Bogor,Barat,3,160,2.554,Angkutan Citra
+T0569,2026-10-02,Tegal,Pantura,4,518,5.706,Angkutan Citra
+T0570,2026-10-03,Jakarta Barat,Barat,6,160,2.556,Angkutan Citra
+T0571,2026-10-03,Jakarta Barat,Barat,6,160,2.556,Sarana Antar Unit
+T0572,2026-10-05,Cimahi,Priangan,6,163,2.586,Trans Gemilang
+T0573,2026-10-05,Tasikmalaya,Priangan,6,370,4.404,Sarana Antar Unit
+T0574,2026-10-05,Semarang,Pantura,6,868,8.787,Sarana Antar Unit
+T0575,2026-10-05,Semarang,Pantura,6,868,8.787,Sarana Antar Unit
+T0576,2026-10-05,Yogyakarta,Selatan,5,928,9.316,Sarana Antar Unit
+T0577,2026-10-05,Malang,Timur,4,1522,14.547,Trans Gemilang
+T0578,2026-10-05,Jakarta Timur,Barat,6,118,2.186,Angkutan Citra
+T0579,2026-10-06,Bandung,Priangan,6,181,2.743,Angkutan Citra
+T0580,2026-10-06,Bandung,Priangan,6,181,2.743,Sarana Antar Unit
+T0581,2026-10-06,Cirebon,Pantura,6,355,4.27,Angkutan Citra
+T0582,2026-10-06,Purwokerto,Selatan,6,606,6.479,Angkutan Citra
+T0583,2026-10-06,Kediri,Timur,1,1348,13.009,Sarana Antar Unit
+T0584,2026-10-07,Jember,Timur,4,1817,17.144,Sarana Antar Unit
+T0585,2026-10-07,Magelang,Selatan,3,855,8.673,Angkutan Citra
+T0586,2026-10-07,Solo,Selatan,6,1019,10.116,Sarana Antar Unit
+T0587,2026-10-07,Madiun,Timur,1,1204,11.747,Angkutan Citra
+T0588,2026-10-08,Surabaya,Timur,6,1509,14.428,Angkutan Citra
+T0589,2026-10-08,Surabaya,Timur,6,1509,14.428,Angkutan Citra
+T0590,2026-10-08,Tangerang,Barat,6,194,2.854,Angkutan Citra
+T0591,2026-10-08,Tangerang,Barat,6,194,2.854,Angkutan Citra
+T0592,2026-10-09,Serang,Barat,6,326,4.018,Angkutan Citra
+T0593,2026-10-09,Garut,Priangan,3,292,3.723,Sarana Antar Unit
+T0594,2026-10-09,Bogor,Barat,6,160,2.554,Trans Gemilang
+T0595,2026-10-09,Tasikmalaya,Priangan,4,370,4.404,Sarana Antar Unit
+T0596,2026-10-09,Tegal,Pantura,6,518,5.706,Sarana Antar Unit
+T0597,2026-10-10,Pekalongan,Pantura,3,662,6.976,Angkutan Citra
+T0598,2026-10-10,Jakarta Timur,Barat,6,118,2.186,Sarana Antar Unit
+T0599,2026-10-10,Jakarta Timur,Barat,6,118,2.186,Trans Gemilang
+T0600,2026-10-10,Cimahi,Priangan,6,163,2.586,Sarana Antar Unit
+T0601,2026-10-10,Jakarta Barat,Barat,6,160,2.556,Trans Gemilang
+T0602,2026-10-10,Cirebon,Pantura,6,355,4.27,Angkutan Citra
+T0603,2026-10-10,Semarang,Pantura,6,868,8.787,Angkutan Citra
+T0604,2026-10-12,Tangerang,Barat,6,194,2.854,Angkutan Citra
+T0605,2026-10-12,Tangerang,Barat,6,194,2.854,Sarana Antar Unit
+T0606,2026-10-12,Bandung,Priangan,6,181,2.743,Angkutan Citra
+T0607,2026-10-12,Bandung,Priangan,6,181,2.743,Angkutan Citra
+T0608,2026-10-12,Yogyakarta,Selatan,6,928,9.316,Trans Gemilang
+T0609,2026-10-12,Malang,Timur,6,1522,14.547,Angkutan Citra
+T0610,2026-10-12,Bogor,Barat,6,160,2.554,Angkutan Citra
+T0611,2026-10-13,Purwokerto,Selatan,5,606,6.479,Sarana Antar Unit
+T0612,2026-10-13,Solo,Selatan,6,1019,10.116,Angkutan Citra
+T0613,2026-10-13,Semarang,Pantura,6,868,8.787,Sarana Antar Unit
+T0614,2026-10-13,Madiun,Timur,3,1204,11.747,Sarana Antar Unit
+T0615,2026-10-13,Kediri,Timur,3,1348,13.009,Sarana Antar Unit
+T0616,2026-10-13,Surabaya,Timur,6,1509,14.428,Angkutan Citra
+T0617,2026-10-13,Tangerang,Barat,6,194,2.854,Trans Gemilang
+T0618,2026-10-13,Serang,Barat,6,326,4.018,Sarana Antar Unit
+T0619,2026-10-14,Jakarta Barat,Barat,6,160,2.556,Angkutan Citra
+T0620,2026-10-14,Solo,Selatan,6,1019,10.116,Angkutan Citra
+T0621,2026-10-14,Jakarta Timur,Barat,6,118,2.186,Sarana Antar Unit
+T0622,2026-10-15,Garut,Priangan,2,292,3.723,Sarana Antar Unit
+T0623,2026-10-15,Tegal,Pantura,5,518,5.706,Angkutan Citra
+T0624,2026-10-15,Yogyakarta,Selatan,6,928,9.316,Sarana Antar Unit
+T0625,2026-10-15,Jember,Timur,4,1817,17.144,Angkutan Citra
+T0626,2026-10-16,Bogor,Barat,6,160,2.554,Sarana Antar Unit
+T0627,2026-10-16,Bandung,Priangan,6,181,2.743,Trans Gemilang
+T0628,2026-10-16,Tasikmalaya,Priangan,5,370,4.404,Angkutan Citra
+T0629,2026-10-16,Malang,Timur,6,1522,14.547,Angkutan Citra
+T0630,2026-10-16,Serang,Barat,6,326,4.018,Sarana Antar Unit
+T0631,2026-10-17,Cirebon,Pantura,5,355,4.27,Sarana Antar Unit
+T0632,2026-10-17,Semarang,Pantura,6,868,8.787,Angkutan Citra
+T0633,2026-10-17,Magelang,Selatan,5,855,8.673,Angkutan Citra
+T0634,2026-10-17,Jakarta Timur,Barat,6,118,2.186,Sarana Antar Unit
+T0635,2026-10-17,Jakarta Timur,Barat,6,118,2.186,Angkutan Citra
+T0636,2026-10-17,Jakarta Timur,Barat,6,118,2.186,Angkutan Citra
+T0637,2026-10-17,Solo,Selatan,6,1019,10.116,Sarana Antar Unit
+T0638,2026-10-17,Surabaya,Timur,6,1509,14.428,Sarana Antar Unit
+T0639,2026-10-19,Jakarta Barat,Barat,6,160,2.556,Angkutan Citra
+T0640,2026-10-19,Tangerang,Barat,6,194,2.854,Angkutan Citra
+T0641,2026-10-19,Bandung,Priangan,6,181,2.743,Sarana Antar Unit
+T0642,2026-10-19,Pekalongan,Pantura,6,662,6.976,Angkutan Citra
+T0643,2026-10-19,Malang,Timur,6,1522,14.547,Angkutan Citra
+T0644,2026-10-20,Cimahi,Priangan,6,163,2.586,Angkutan Citra
+T0645,2026-10-20,Kediri,Timur,3,1348,13.009,Sarana Antar Unit
+T0646,2026-10-20,Jakarta Barat,Barat,6,160,2.556,Trans Gemilang
+T0647,2026-10-21,Madiun,Timur,1,1204,11.747,Sarana Antar Unit
+T0648,2026-10-21,Surabaya,Timur,4,1509,14.428,Sarana Antar Unit
+T0649,2026-10-21,Jember,Timur,3,1817,17.144,Trans Gemilang
+T0650,2026-10-21,Garut,Priangan,2,292,3.723,Sarana Antar Unit
+T0651,2026-10-21,Purwokerto,Selatan,3,606,6.479,Sarana Antar Unit
+T0652,2026-10-21,Jakarta Timur,Barat,6,118,2.186,Trans Gemilang
+T0653,2026-10-21,Cirebon,Pantura,6,355,4.27,Angkutan Citra
+T0654,2026-10-22,Serang,Barat,3,326,4.018,Sarana Antar Unit
+T0655,2026-10-22,Bogor,Barat,6,160,2.554,Sarana Antar Unit
+T0656,2026-10-22,Bandung,Priangan,5,181,2.743,Sarana Antar Unit
+T0657,2026-10-22,Tangerang,Barat,6,194,2.854,Trans Gemilang
+T0658,2026-10-22,Semarang,Pantura,6,868,8.787,Angkutan Citra
+T0659,2026-10-23,Solo,Selatan,3,1019,10.116,Sarana Antar Unit
+T0660,2026-10-23,Jakarta Timur,Barat,6,118,2.186,Trans Gemilang
+T0661,2026-10-23,Jakarta Barat,Barat,6,160,2.556,Trans Gemilang
+T0662,2026-10-23,Jakarta Barat,Barat,6,160,2.556,Sarana Antar Unit
+T0663,2026-10-24,Yogyakarta,Selatan,5,928,9.316,Angkutan Citra
+T0664,2026-10-24,Tasikmalaya,Priangan,5,370,4.404,Sarana Antar Unit
+T0665,2026-10-24,Tegal,Pantura,5,518,5.706,Trans Gemilang
+T0666,2026-10-24,Magelang,Selatan,5,855,8.673,Sarana Antar Unit
+T0667,2026-10-24,Surabaya,Timur,6,1509,14.428,Sarana Antar Unit
+T0668,2026-10-24,Bogor,Barat,6,160,2.554,Trans Gemilang
+T0669,2026-10-24,Jakarta Barat,Barat,6,160,2.556,Sarana Antar Unit
+T0670,2026-10-26,Cimahi,Priangan,5,163,2.586,Sarana Antar Unit
+T0671,2026-10-26,Cirebon,Pantura,1,355,4.27,Sarana Antar Unit
+T0672,2026-10-26,Malang,Timur,6,1522,14.547,Trans Gemilang
+T0673,2026-10-26,Jakarta Timur,Barat,6,118,2.186,Sarana Antar Unit
+T0674,2026-10-27,Jember,Timur,2,1817,17.144,Sarana Antar Unit
+T0675,2026-10-27,Tangerang,Barat,6,194,2.854,Sarana Antar Unit
+T0676,2026-10-27,Garut,Priangan,5,292,3.723,Trans Gemilang
+T0677,2026-10-27,Purwokerto,Selatan,3,606,6.479,Angkutan Citra
+T0678,2026-10-27,Madiun,Timur,2,1204,11.747,Sarana Antar Unit
+T0679,2026-10-27,Surabaya,Timur,6,1509,14.428,Sarana Antar Unit
+T0680,2026-10-28,Serang,Barat,6,326,4.018,Trans Gemilang
+T0681,2026-10-28,Kediri,Timur,6,1348,13.009,Angkutan Citra
+T0682,2026-10-28,Jakarta Barat,Barat,6,160,2.556,Trans Gemilang
+T0683,2026-10-28,Surabaya,Timur,6,1509,14.428,Sarana Antar Unit
+T0684,2026-10-29,Bandung,Priangan,6,181,2.743,Trans Gemilang
+T0685,2026-10-29,Pekalongan,Pantura,1,662,6.976,Angkutan Citra
+T0686,2026-10-29,Semarang,Pantura,5,868,8.787,Angkutan Citra
+T0687,2026-10-29,Solo,Selatan,5,1019,10.116,Sarana Antar Unit
+T0688,2026-10-29,Surabaya,Timur,6,1509,14.428,Angkutan Citra
+T0689,2026-10-30,Malang,Timur,6,1522,14.547,Sarana Antar Unit
+T0690,2026-10-30,Jakarta Timur,Barat,6,118,2.186,Trans Gemilang
+T0691,2026-10-30,Bogor,Barat,6,160,2.554,Trans Gemilang
+T0692,2026-10-31,Tegal,Pantura,4,518,5.706,Sarana Antar Unit
+T0693,2026-10-31,Magelang,Selatan,5,855,8.673,Sarana Antar Unit
+T0694,2026-10-31,Cirebon,Pantura,6,355,4.27,Angkutan Citra
+T0695,2026-11-02,Tasikmalaya,Priangan,3,370,4.404,Sarana Antar Unit
+T0696,2026-11-02,Bandung,Priangan,6,181,2.743,Angkutan Citra
+T0697,2026-11-02,Garut,Priangan,3,292,3.723,Angkutan Citra
+T0698,2026-11-02,Yogyakarta,Selatan,3,928,9.316,Trans Gemilang
+T0699,2026-11-02,Madiun,Timur,6,1204,11.747,Trans Gemilang
+T0700,2026-11-02,Jember,Timur,3,1817,17.144,Trans Gemilang
+T0701,2026-11-02,Tangerang,Barat,6,194,2.854,Angkutan Citra
+T0702,2026-11-03,Surabaya,Timur,4,1509,14.428,Trans Gemilang
+T0703,2026-11-03,Jakarta Barat,Barat,6,160,2.556,Angkutan Citra
+T0704,2026-11-03,Bogor,Barat,6,160,2.554,Angkutan Citra
+T0705,2026-11-03,Cimahi,Priangan,6,163,2.586,Angkutan Citra
+T0706,2026-11-03,Jakarta Timur,Barat,6,118,2.186,Angkutan Citra
+T0707,2026-11-04,Pekalongan,Pantura,2,662,6.976,Angkutan Citra
+T0708,2026-11-04,Semarang,Pantura,6,868,8.787,Angkutan Citra
+T0709,2026-11-04,Tangerang,Barat,6,194,2.854,Sarana Antar Unit
+T0710,2026-11-04,Jakarta Timur,Barat,6,118,2.186,Angkutan Citra
+T0711,2026-11-05,Serang,Barat,5,326,4.018,Sarana Antar Unit
+T0712,2026-11-05,Purwokerto,Selatan,1,606,6.479,Angkutan Citra
+T0713,2026-11-05,Solo,Selatan,6,1019,10.116,Angkutan Citra
+T0714,2026-11-05,Bogor,Barat,6,160,2.554,Trans Gemilang
+T0715,2026-11-05,Surabaya,Timur,6,1509,14.428,Angkutan Citra
+T0716,2026-11-06,Jakarta Barat,Barat,4,160,2.556,Trans Gemilang
+T0717,2026-11-06,Cirebon,Pantura,3,355,4.27,Angkutan Citra
+T0718,2026-11-06,Magelang,Selatan,6,855,8.673,Sarana Antar Unit
+T0719,2026-11-06,Madiun,Timur,2,1204,11.747,Trans Gemilang
+T0720,2026-11-06,Malang,Timur,3,1522,14.547,Sarana Antar Unit
+T0721,2026-11-07,Cimahi,Priangan,3,163,2.586,Sarana Antar Unit
+T0722,2026-11-07,Garut,Priangan,4,292,3.723,Sarana Antar Unit
+T0723,2026-11-07,Tasikmalaya,Priangan,3,370,4.404,Angkutan Citra
+T0724,2026-11-07,Yogyakarta,Selatan,6,928,9.316,Sarana Antar Unit
+T0725,2026-11-07,Bandung,Priangan,6,181,2.743,Trans Gemilang
+T0726,2026-11-09,Tegal,Pantura,1,518,5.706,Trans Gemilang
+T0727,2026-11-09,Jakarta Timur,Barat,6,118,2.186,Sarana Antar Unit
+T0728,2026-11-09,Jakarta Barat,Barat,6,160,2.556,Angkutan Citra
+T0729,2026-11-09,Cirebon,Pantura,6,355,4.27,Sarana Antar Unit
+T0730,2026-11-10,Bogor,Barat,6,160,2.554,Angkutan Citra
+T0731,2026-11-10,Semarang,Pantura,4,868,8.787,Angkutan Citra
+T0732,2026-11-10,Surabaya,Timur,6,1509,14.428,Angkutan Citra
+T0733,2026-11-10,Jember,Timur,4,1817,17.144,Sarana Antar Unit
+T0734,2026-11-10,Tangerang,Barat,6,194,2.854,Angkutan Citra
+T0735,2026-11-11,Purwokerto,Selatan,3,606,6.479,Angkutan Citra
+T0736,2026-11-11,Jakarta Timur,Barat,6,118,2.186,Trans Gemilang
+T0737,2026-11-11,Jakarta Barat,Barat,6,160,2.556,Sarana Antar Unit
+T0738,2026-11-11,Cimahi,Priangan,6,163,2.586,Angkutan Citra
+T0739,2026-11-11,Tangerang,Barat,6,194,2.854,Angkutan Citra
+T0740,2026-11-12,Serang,Barat,2,326,4.018,Angkutan Citra
+T0741,2026-11-12,Bandung,Priangan,6,181,2.743,Sarana Antar Unit
+T0742,2026-11-12,Yogyakarta,Selatan,4,928,9.316,Trans Gemilang
+T0743,2026-11-12,Solo,Selatan,2,1019,10.116,Angkutan Citra
+T0744,2026-11-12,Madiun,Timur,4,1204,11.747,Sarana Antar Unit
+T0745,2026-11-13,Garut,Priangan,3,292,3.723,Angkutan Citra
+T0746,2026-11-13,Tasikmalaya,Priangan,3,370,4.404,Sarana Antar Unit
+T0747,2026-11-13,Pekalongan,Pantura,2,662,6.976,Angkutan Citra
+T0748,2026-11-13,Malang,Timur,4,1522,14.547,Trans Gemilang
+T0749,2026-11-13,Jakarta Barat,Barat,6,160,2.556,Angkutan Citra
+T0750,2026-11-13,Jakarta Timur,Barat,6,118,2.186,Angkutan Citra
+T0751,2026-11-14,Magelang,Selatan,3,855,8.673,Angkutan Citra
+T0752,2026-11-14,Surabaya,Timur,4,1509,14.428,Sarana Antar Unit
+T0753,2026-11-14,Kediri,Timur,4,1348,13.009,Angkutan Citra
+T0754,2026-11-16,Jember,Timur,5,1817,17.144,Sarana Antar Unit
+T0755,2026-11-16,Tangerang,Barat,6,194,2.854,Angkutan Citra
+T0757,2026-11-16,Bogor,Barat,5,160,2.554,Trans Gemilang
+T0758,2026-11-16,Tegal,Pantura,5,518,5.706,Trans Gemilang
+T0759,2026-11-16,Semarang,Pantura,6,868,8.787,Sarana Antar Unit
+T0760,2026-11-16,Bandung,Priangan,6,181,2.743,Sarana Antar Unit
+T0761,2026-11-16,Cirebon,Pantura,6,355,4.27,Angkutan Citra
+T0768,2026-11-18,Solo,Selatan,3,1019,10.116,Angkutan Citra

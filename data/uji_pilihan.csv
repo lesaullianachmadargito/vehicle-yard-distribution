@@ -1,0 +1,7 @@
+pilihan,tepat_rata,tepat_p5,tepat_p95,hari_rata,muatan_rata,biaya_juta_per_unit,perjalanan,hari_menunggu_muat
+Cara sekarang: tunggu penuh per cabang,0.7687,0.6936,0.8246,4.11,4.98,1.364,678.4,2.03
+Tambah 3 truk,0.8442,0.8189,0.8701,3.65,4.93,1.379,681.0,1.62
+Pindai lokasi saat unit dipindah,0.7893,0.6979,0.846,3.99,4.96,1.366,680.0,2.03
+Hari berangkat tetap per jalur,0.954,0.9255,0.9744,2.95,5.71,1.336,589.0,0.88
+"Gabung cabang sejalur, dahulukan yang mendesak",0.9782,0.9569,0.9924,2.62,5.63,1.386,596.6,0.58
+Gabung cabang sejalur dan pindai lokasi,0.9781,0.9347,0.9957,2.57,5.68,1.374,590.8,0.6

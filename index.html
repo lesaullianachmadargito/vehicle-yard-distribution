@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gudang pusat dan pengiriman unit ke 22 cabang</title>
+<meta name="description" content="Kinerja gudang dan pengiriman kendaraan ke 22 cabang di Jawa: menunggu truk, muatan, ketepatan lokasi, kerusakan, enam pilihan yang diuji, dan lembar periksa unit. Data fiktif.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<section id="atas" class="papan">
+  <div class="bingkai">
+    <h1>Truk yang menunggu penuh justru berangkat lebih kosong</h1>
+    <p class="lead">Gudang pusat di Karawang mengirim 3.395 kendaraan ke 22 cabang dalam 24 minggu. Setiap cabang menunggu truknya sendiri sampai berisi enam unit. Yang terjadi: rata-rata hanya lima unit per truk, dan satu dari lima kendaraan tiba terlambat.</p>
+    <div class="saklar" role="group" aria-label="Cara mengirim"><button aria-pressed="true" data-c="0">Satu truk untuk satu cabang</button><button aria-pressed="false" data-c="4">Satu truk untuk cabang sejalur</button></div>
+    <div id="peta"></div>
+    <dl id="hasil" aria-live="polite"></dl>
+    <p class="kecil">Titik kuning: cabang dengan kurang dari 75% unit tiba sesuai janji pada data 24 minggu. Arahkan kursor ke titik untuk melihat angkanya. Angka di bawah peta adalah rata-rata 30 kali uji.</p>
+  </div>
+</section>
+<section id="waktu">
+  <h2>Kendaraan lebih lama menunggu truk daripada berada di jalan</h2>
+  <div class="kolom"><p class="lead">Dari permintaan sampai tiba butuh 3,9 hari kerja. Separuhnya habis untuk menunggu muatan.</p><p>Aturan sekarang memberangkatkan truk bila sudah penuh atau bila unit pertama sudah menunggu empat hari. Cabang kecil hampir selalu mencapai batas empat hari itu lebih dulu, jadi truknya berangkat dengan satu sampai tiga unit.</p></div>
+  <div class="gulir"><div id="hari"></div></div>
+</section>
+<section id="muat">
+  <h2>124 truk berangkat dengan tiga unit atau kurang</h2>
+  <div class="kolom"><p class="lead">Satu unit di truk kosong berongkos sembilan kali lipat dibanding truk penuh.</p><p>Ongkos per unit di sini mencampur rute dekat dan jauh, sehingga sebagian perbedaannya berasal dari jarak. Cabang jauh memang lebih sering mengirim truk yang belum penuh.</p></div>
+  <div class="gulir"><div id="biaya"></div></div>
+</section>
+<section id="pilihan">
+  <h2>Menggabung cabang sejalur mengalahkan tambahan tiga truk</h2>
+  <div class="kolom"><p class="lead">Enam cara dicoba masing-masing 30 kali dengan permintaan yang berbeda-beda.</p><p>Saran saya: gabung cabang sejalur dan dahulukan unit yang janjinya paling dekat. Ongkos per unit naik 2% karena truk singgah di beberapa kota, tetapi jumlah perjalanan turun 12%. Bila gudang ingin jadwal yang mudah diingat sopir dan cabang, hari berangkat tetap per jalur adalah pilihan kedua dan ongkosnya paling rendah.</p></div>
+  <div class="gulir"><table id="tuji"></table></div>
+</section>
+<section id="gudang">
+  <h2>Di dalam gudang: unit yang petaknya salah di sistem</h2>
+  <div class="tigakolom"><div><p class="lead">380 unit, atau 11%, tidak ada di petak yang tertulis.</p><p>Petugas mencarinya rata-rata satu hari lebih lama. Hanya 73% yang tiba sesuai janji, dibanding 81% untuk unit lain.</p></div><div><p class="lead">290 unit lewat jadwal rawat 30 hari.</p><p>Unit yang diam perlu diperiksa aki dan tekanan bannya. Dari 644 unit yang menginap lebih dari 30 hari, hampir separuhnya terlewat.</p></div><div><p class="lead">51 dari 75 kerusakan baru terlihat di cabang.</p><p>Asal kerusakan tidak bisa dibuktikan bila kondisi unit tidak dicatat di setiap serah terima. Karena itu saya membuat lembar periksa di bawah ini.</p></div></div>
+</section>
+<section id="periksa">
+  <h2>Coba lembar periksa unit</h2>
+  <p class="lead">Pilih titik serah terima, pilih jenis kerusakan, lalu tekan bagian mobil yang rusak. Lembar ini mencatat di mana kerusakan pertama kali terlihat dan memutuskan apakah unit boleh lanjut.</p>
+  <div class="titik" role="group" aria-label="Titik serah terima" id="titik"></div>
+  <div class="alat"><div><div class="jenis" role="group" aria-label="Jenis kerusakan" id="jenis"></div><div id="mobil"></div></div><div><form id="isi"></form><div id="putusan" aria-live="polite"></div><button id="unduh" type="button">Unduh catatan (CSV)</button></div></div>
+</section>
+<section id="berkas" class="kolom">
+  <div><h2>Berkas</h2><ul><li><a href="files/buku-kerja-distribusi.xlsx">Buku kerja distribusi</a>: kinerja mingguan, 22 cabang, rencana berangkat harian, audit lokasi, dan lembar periksa; 1.053 rumus</li><li><a href="sql/angka.sql">Kueri SQL</a> untuk semua angka di halaman ini</li><li><a href="data/unit.csv">Data 3.395 unit</a> dan <a href="data/perjalanan.csv">693 perjalanan</a></li><li><a href="https://github.com/lesaullianachmadargito/vehicle-yard-distribution">Kode sumber dan simulasi</a></li></ul></div>
+  <div><h2>Batasan</h2><p>Perusahaan, permintaan, pengangkut, dan ongkos dibuat dengan simulasi. Jarak cabang dihitung dari titik kota, bukan dari rute tol yang sebenarnya. Hasil uji berlaku untuk pola permintaan ini. Di gudang nyata, langkah pertamanya adalah mengganti data ini dengan catatan perjalanan tiga bulan terakhir.</p><p>Garis pantai dari Natural Earth. Les' Aullian Achmad Argito, Desember 2026. <a href="https://lesaullianachmadargito.github.io/">Portofolio lain</a></p></div>
+</section>
+</main>
+<script src="data.js"></script><script src="app.js"></script>
+</body>
+</html>

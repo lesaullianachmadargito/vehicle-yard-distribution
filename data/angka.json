@@ -1,0 +1,541 @@
+{
+ "ringkas": [
+  {
+   "unit": 3395,
+   "tepat": 0.7985272459499264,
+   "terlambat": 684,
+   "hari": 3.9169366715758467,
+   "siap": 0.554639175257732,
+   "tunggu_muat": 1.98379970544919,
+   "jalan": 1.3784977908689249,
+   "muatan": 5.0230880230880235,
+   "perjalanan": 693,
+   "biaya": 1.3444748635449562,
+   "truk_setengah": 124,
+   "salah_lokasi": 0.11192930780559647,
+   "lewat_perawatan": 290,
+   "simpan30": 644
+  }
+ ],
+ "muatan": [
+  {
+   "unit": 1,
+   "perjalanan": 20,
+   "biaya_per_unit": 8.873800000000001
+  },
+  {
+   "unit": 2,
+   "perjalanan": 43,
+   "biaya_per_unit": 4.363790697674419
+  },
+  {
+   "unit": 3,
+   "perjalanan": 61,
+   "biaya_per_unit": 2.789027322404372
+  },
+  {
+   "unit": 4,
+   "perjalanan": 72,
+   "biaya_per_unit": 2.21438888888889
+  },
+  {
+   "unit": 5,
+   "perjalanan": 78,
+   "biaya_per_unit": 1.369884615384616
+  },
+  {
+   "unit": 6,
+   "perjalanan": 419,
+   "biaya_per_unit": 0.9725393794749368
+  }
+ ],
+ "jalur": [
+  {
+   "jalur": "Priangan",
+   "unit": 572,
+   "tepat": 0.708041958041958,
+   "tunggu": 2.0646853146853146,
+   "jalan": 0.8671328671328671,
+   "muatan": 4.932773109243698,
+   "biaya": 0.6568603066439526
+  },
+  {
+   "jalur": "Pantura",
+   "unit": 517,
+   "tepat": 0.746615087040619,
+   "tunggu": 2.106382978723404,
+   "jalan": 1.6421663442940038,
+   "muatan": 4.761061946902655,
+   "biaya": 1.3879479553903347
+  },
+  {
+   "jalur": "Selatan",
+   "unit": 445,
+   "tepat": 0.8067415730337079,
+   "tunggu": 2.2247191011235956,
+   "jalan": 1.8696629213483147,
+   "muatan": 4.445544554455446,
+   "biaya": 1.9754164810690429
+  },
+  {
+   "jalur": "Barat",
+   "unit": 1209,
+   "tepat": 0.8072787427626137,
+   "tunggu": 1.7642679900744418,
+   "jalan": 0.8097601323407775,
+   "muatan": 5.802816901408451,
+   "biaya": 0.463886731391585
+  },
+  {
+   "jalur": "Timur",
+   "unit": 652,
+   "tepat": 0.897239263803681,
+   "tunggu": 2.058282208588957,
+   "jalan": 2.3374233128834354,
+   "muatan": 4.5646258503401365,
+   "biaya": 3.1110253353204236
+  }
+ ],
+ "cabang": [
+  {
+   "cabang": "Tasikmalaya",
+   "jalur": "Priangan",
+   "lintang": -7.33,
+   "bujur": 108.22,
+   "km": 185,
+   "janji_hari": 4,
+   "unit": 98,
+   "tepat": 0.5306122448979592,
+   "tunggu": 2.306122448979592,
+   "muatan": 4.08
+  },
+  {
+   "cabang": "Garut",
+   "jalur": "Priangan",
+   "lintang": -7.22,
+   "bujur": 107.9,
+   "km": 146,
+   "janji_hari": 4,
+   "unit": 84,
+   "tepat": 0.5714285714285714,
+   "tunggu": 2.2738095238095237,
+   "muatan": 3.909090909090909
+  },
+  {
+   "cabang": "Serang",
+   "jalur": "Barat",
+   "lintang": -6.12,
+   "bujur": 106.15,
+   "km": 163,
+   "janji_hari": 4,
+   "unit": 120,
+   "tepat": 0.575,
+   "tunggu": 2.4916666666666667,
+   "muatan": 4.8
+  },
+  {
+   "cabang": "Semarang",
+   "jalur": "Pantura",
+   "lintang": -6.98,
+   "bujur": 110.42,
+   "km": 434,
+   "janji_hari": 5,
+   "unit": 216,
+   "tepat": 0.6527777777777778,
+   "tunggu": 1.9768518518518519,
+   "muatan": 5.7631578947368425
+  },
+  {
+   "cabang": "Jember",
+   "jalur": "Timur",
+   "lintang": -8.17,
+   "bujur": 113.7,
+   "km": 909,
+   "janji_hari": 7,
+   "unit": 63,
+   "tepat": 0.6984126984126984,
+   "tunggu": 2.3333333333333335,
+   "muatan": 3.142857142857143
+  },
+  {
+   "cabang": "Cimahi",
+   "jalur": "Priangan",
+   "lintang": -6.88,
+   "bujur": 107.54,
+   "km": 82,
+   "janji_hari": 4,
+   "unit": 121,
+   "tepat": 0.7107438016528925,
+   "tunggu": 2.239669421487603,
+   "muatan": 4.88
+  },
+  {
+   "cabang": "Solo",
+   "jalur": "Selatan",
+   "lintang": -7.56,
+   "bujur": 110.83,
+   "km": 509,
+   "janji_hari": 6,
+   "unit": 156,
+   "tepat": 0.7307692307692307,
+   "tunggu": 2.0641025641025643,
+   "muatan": 5.096774193548387
+  },
+  {
+   "cabang": "Bogor",
+   "jalur": "Barat",
+   "lintang": -6.59,
+   "bujur": 106.8,
+   "km": 80,
+   "janji_hari": 4,
+   "unit": 224,
+   "tepat": 0.7857142857142857,
+   "tunggu": 1.8303571428571428,
+   "muatan": 5.794871794871795
+  },
+  {
+   "cabang": "Tegal",
+   "jalur": "Pantura",
+   "lintang": -6.87,
+   "bujur": 109.13,
+   "km": 259,
+   "janji_hari": 5,
+   "unit": 81,
+   "tepat": 0.7901234567901234,
+   "tunggu": 2.2839506172839505,
+   "muatan": 3.782608695652174
+  },
+  {
+   "cabang": "Cirebon",
+   "jalur": "Pantura",
+   "lintang": -6.73,
+   "bujur": 108.55,
+   "km": 177,
+   "janji_hari": 5,
+   "unit": 144,
+   "tepat": 0.7916666666666666,
+   "tunggu": 2.125,
+   "muatan": 5.1
+  },
+  {
+   "cabang": "Bandung",
+   "jalur": "Priangan",
+   "lintang": -6.92,
+   "bujur": 107.61,
+   "km": 91,
+   "janji_hari": 4,
+   "unit": 269,
+   "tepat": 0.8141263940520446,
+   "tunggu": 1.8327137546468402,
+   "muatan": 5.8936170212765955
+  },
+  {
+   "cabang": "Purwokerto",
+   "jalur": "Selatan",
+   "lintang": -7.42,
+   "bujur": 109.24,
+   "km": 303,
+   "janji_hari": 6,
+   "unit": 76,
+   "tepat": 0.8157894736842105,
+   "tunggu": 2.6184210526315788,
+   "muatan": 3.347826086956522
+  },
+  {
+   "cabang": "Yogyakarta",
+   "jalur": "Selatan",
+   "lintang": -7.8,
+   "bujur": 110.37,
+   "km": 464,
+   "janji_hari": 6,
+   "unit": 129,
+   "tepat": 0.8217054263565892,
+   "tunggu": 2.062015503875969,
+   "muatan": 4.961538461538462
+  },
+  {
+   "cabang": "Tangerang",
+   "jalur": "Barat",
+   "lintang": -6.18,
+   "bujur": 106.63,
+   "km": 97,
+   "janji_hari": 4,
+   "unit": 248,
+   "tepat": 0.8346774193548387,
+   "tunggu": 1.8185483870967742,
+   "muatan": 6.0
+  },
+  {
+   "cabang": "Jakarta Barat",
+   "jalur": "Barat",
+   "lintang": -6.17,
+   "bujur": 106.76,
+   "km": 80,
+   "janji_hari": 4,
+   "unit": 294,
+   "tepat": 0.8469387755102041,
+   "tunggu": 1.6122448979591837,
+   "muatan": 5.921568627450981
+  },
+  {
+   "cabang": "Jakarta Timur",
+   "jalur": "Barat",
+   "lintang": -6.24,
+   "bujur": 106.9,
+   "km": 59,
+   "janji_hari": 4,
+   "unit": 323,
+   "tepat": 0.8513931888544891,
+   "tunggu": 1.5448916408668731,
+   "muatan": 6.0
+  },
+  {
+   "cabang": "Madiun",
+   "jalur": "Timur",
+   "lintang": -7.63,
+   "bujur": 111.52,
+   "km": 602,
+   "janji_hari": 7,
+   "unit": 76,
+   "tepat": 0.881578947368421,
+   "tunggu": 2.526315789473684,
+   "muatan": 3.2083333333333335
+  },
+  {
+   "cabang": "Pekalongan",
+   "jalur": "Pantura",
+   "lintang": -6.89,
+   "bujur": 109.67,
+   "km": 331,
+   "janji_hari": 5,
+   "unit": 76,
+   "tepat": 0.881578947368421,
+   "tunggu": 2.25,
+   "muatan": 3.590909090909091
+  },
+  {
+   "cabang": "Kediri",
+   "jalur": "Timur",
+   "lintang": -7.82,
+   "bujur": 112.01,
+   "km": 674,
+   "janji_hari": 7,
+   "unit": 75,
+   "tepat": 0.8933333333333333,
+   "tunggu": 2.28,
+   "muatan": 3.9047619047619047
+  },
+  {
+   "cabang": "Magelang",
+   "jalur": "Selatan",
+   "lintang": -7.48,
+   "bujur": 110.22,
+   "km": 427,
+   "janji_hari": 6,
+   "unit": 84,
+   "tepat": 0.9166666666666666,
+   "tunggu": 2.4166666666666665,
+   "muatan": 4.0476190476190474
+  },
+  {
+   "cabang": "Surabaya",
+   "jalur": "Timur",
+   "lintang": -7.26,
+   "bujur": 112.75,
+   "km": 754,
+   "janji_hari": 7,
+   "unit": 285,
+   "tepat": 0.9192982456140351,
+   "tunggu": 1.8280701754385964,
+   "muatan": 5.8
+  },
+  {
+   "cabang": "Malang",
+   "jalur": "Timur",
+   "lintang": -7.98,
+   "bujur": 112.63,
+   "km": 761,
+   "janji_hari": 7,
+   "unit": 153,
+   "tepat": 0.9477124183006536,
+   "tunggu": 2.0326797385620914,
+   "muatan": 5.032258064516129
+  }
+ ],
+ "lokasi": [
+  {
+   "salah_lokasi": 0,
+   "unit": 3015,
+   "tepat": 0.8076285240464345,
+   "siap": 0.445771144278607
+  },
+  {
+   "salah_lokasi": 1,
+   "unit": 380,
+   "tepat": 0.7263157894736842,
+   "siap": 1.418421052631579
+  }
+ ],
+ "rusak": [
+  {
+   "rusak_di": "di perjalanan",
+   "unit": 28,
+   "baru_di_cabang": 28
+  },
+  {
+   "rusak_di": "datang dari pabrik",
+   "unit": 21,
+   "baru_di_cabang": 2
+  },
+  {
+   "rusak_di": "dipindah di gudang",
+   "unit": 17,
+   "baru_di_cabang": 12
+  },
+  {
+   "rusak_di": "dimuat ke truk",
+   "unit": 9,
+   "baru_di_cabang": 9
+  }
+ ],
+ "pengangkut": [
+  {
+   "pengangkut": "Angkutan Citra",
+   "perjalanan": 302,
+   "unit": 1474,
+   "rusak": 7,
+   "tepat": 0.8080054274084125
+  },
+  {
+   "pengangkut": "Sarana Antar Unit",
+   "perjalanan": 232,
+   "unit": 1154,
+   "rusak": 5,
+   "tepat": 0.7850953206239168
+  },
+  {
+   "pengangkut": "Trans Gemilang",
+   "perjalanan": 154,
+   "unit": 767,
+   "rusak": 16,
+   "tepat": 0.8005215123859192
+  }
+ ],
+ "pekan": [
+  {
+   "pekan": "2026-06-08",
+   "unit": 146,
+   "tepat": 0.863013698630137
+  },
+  {
+   "pekan": "2026-06-15",
+   "unit": 136,
+   "tepat": 0.9117647058823529
+  },
+  {
+   "pekan": "2026-06-22",
+   "unit": 152,
+   "tepat": 0.9407894736842105
+  },
+  {
+   "pekan": "2026-06-29",
+   "unit": 189,
+   "tepat": 0.8994708994708994
+  },
+  {
+   "pekan": "2026-07-06",
+   "unit": 140,
+   "tepat": 0.8285714285714286
+  },
+  {
+   "pekan": "2026-07-13",
+   "unit": 148,
+   "tepat": 0.9459459459459459
+  },
+  {
+   "pekan": "2026-07-20",
+   "unit": 125,
+   "tepat": 0.864
+  },
+  {
+   "pekan": "2026-07-27",
+   "unit": 157,
+   "tepat": 0.9044585987261147
+  },
+  {
+   "pekan": "2026-08-03",
+   "unit": 131,
+   "tepat": 0.8854961832061069
+  },
+  {
+   "pekan": "2026-08-10",
+   "unit": 140,
+   "tepat": 0.9214285714285714
+  },
+  {
+   "pekan": "2026-08-17",
+   "unit": 137,
+   "tepat": 0.8394160583941606
+  },
+  {
+   "pekan": "2026-08-24",
+   "unit": 200,
+   "tepat": 0.795
+  },
+  {
+   "pekan": "2026-08-31",
+   "unit": 150,
+   "tepat": 0.6533333333333333
+  },
+  {
+   "pekan": "2026-09-07",
+   "unit": 145,
+   "tepat": 0.8413793103448276
+  },
+  {
+   "pekan": "2026-09-14",
+   "unit": 154,
+   "tepat": 0.7402597402597403
+  },
+  {
+   "pekan": "2026-09-21",
+   "unit": 209,
+   "tepat": 0.49760765550239233
+  },
+  {
+   "pekan": "2026-09-28",
+   "unit": 143,
+   "tepat": 0.35664335664335667
+  },
+  {
+   "pekan": "2026-10-05",
+   "unit": 144,
+   "tepat": 0.5694444444444444
+  },
+  {
+   "pekan": "2026-10-12",
+   "unit": 142,
+   "tepat": 0.7464788732394366
+  },
+  {
+   "pekan": "2026-10-19",
+   "unit": 153,
+   "tepat": 0.8823529411764706
+  },
+  {
+   "pekan": "2026-10-26",
+   "unit": 128,
+   "tepat": 0.8828125
+  },
+  {
+   "pekan": "2026-11-02",
+   "unit": 121,
+   "tepat": 0.859504132231405
+  },
+  {
+   "pekan": "2026-11-09",
+   "unit": 105,
+   "tepat": 0.8952380952380953
+  }
+ ]
+}
